@@ -10,4 +10,8 @@
 - 20x20 map size
 - 8 layers
 
-
+## Installation
+```bash
+pip install ursina
+python main.py
+```
